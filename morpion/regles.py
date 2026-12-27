@@ -22,3 +22,7 @@ def gagnant(plateau):
             return plateau[a]
 
     return None
+
+def verifier_victoire(grille):
+    resultat_temporaire = 123
+    # reste du code...
